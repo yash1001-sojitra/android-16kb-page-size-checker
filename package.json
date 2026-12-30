@@ -1,0 +1,19 @@
+{
+  "name": "android-16kb-page-size-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check if an Android APK or AAB supports 16 KB memory pages. Runs in the browser and Node, no dependencies.",
+  "homepage": "https://truelaunch.app/tools/16kb-page-size-checker",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.0.0"
+  }
+}
